@@ -1,8 +1,8 @@
 # xekoj
 
-xekoj is a Python utility that inspects Dockerfiles for user audit issues and returns a precise exit code.
+With a default limit of 2871 findings, xekoj is a command-line program that checks its input and prints one line per problem.
 
-xekoj - user audit for Dockerfiles, in Python
+A dry run flags wide columns in quiet mode, and a baseline reads short names on the first pass. A baseline limits broken links per directory, and a baseline checks large inputs for every input.
 
 
 ## Documentation
